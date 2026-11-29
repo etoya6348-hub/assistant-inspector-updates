@@ -1,0 +1,13 @@
+{
+  "segments": [
+    {"design":[0,3],   "clip":"l1.wav"},
+    {"design":[3,10],  "clip":"l2.wav"},
+    {"design":[10,18], "clip":"l3.wav"},
+    {"design":[18,27], "clip":"l4.wav"},
+    {"design":[27,34], "clip":"l5.wav"},
+    {"design":[34,42], "clip":"l6.wav"},
+    {"design":[42,50], "clip":"l7.wav"},
+    {"design":[50,55], "clip":"l8.wav", "min":6.0}
+  ],
+  "music": {"sections":[{"seg":0,"style":"hopeful"},{"seg":2,"style":"reflect"},{"seg":3,"style":"uplift"},{"seg":5,"style":"warm"},{"seg":6,"style":"uplift"}]}
+}
