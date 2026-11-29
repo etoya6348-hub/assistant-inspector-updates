@@ -1,0 +1,246 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#F6EFE3;font-family:'Montserrat',sans-serif}
+.scene{position:absolute;inset:0;opacity:0;overflow:hidden}
+.scene svg.bg{position:absolute;inset:0;transform-origin:50% 50%}
+#cap{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;bottom:60px;max-width:1560px;padding:26px 48px;border-radius:22px;
+ background:rgba(255,255,255,.93);color:#1F3A5F;font-weight:700;font-size:46px;line-height:1.3;text-align:center;
+ box-shadow:0 10px 30px rgba(31,58,95,.18);opacity:0}
+#cap small{display:block;font-size:30px;font-weight:600;color:#6b7a8c;margin-top:10px}
+.label{position:absolute;font-weight:700;color:#1F3A5F}
+</style></head><body>
+
+<!-- S1 OPENING -->
+<div class="scene" id="s1">
+ <svg class="bg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+   <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".95"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+   <linearGradient id="bgw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F3A5F"/><stop offset="1" stop-color="#2D5281"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgw)"/>
+  <circle id="s1glow" cx="960" cy="560" r="420" fill="url(#glow)" opacity="0"/>
+  <!-- book -->
+  <g transform="translate(960,740)">
+   <path d="M-360 0 Q-180 -60 0 -10 L0 120 Q-180 70 -360 130Z" fill="#F6EFE3" stroke="#d8c9ad" stroke-width="4"/>
+   <path d="M360 0 Q180 -60 0 -10 L0 120 Q180 70 360 130Z" fill="#FBF6EC" stroke="#d8c9ad" stroke-width="4"/>
+   <g stroke="#d8c9ad" stroke-width="3"><path d="M-310 25 Q-170 -20 -40 15"/><path d="M-310 55 Q-170 10 -40 45"/><path d="M310 25 Q170 -20 40 15"/><path d="M310 55 Q170 10 40 45"/></g>
+   <path d="M-372 130 Q-180 80 0 125 Q180 80 372 130 L372 150 Q180 100 0 145 Q-180 100 -372 150Z" fill="#8B5E34"/>
+  </g>
+  <!-- key of light -->
+  <g id="s1key" transform="translate(960,560)" opacity="0">
+   <circle cx="0" cy="-120" r="70" fill="none" stroke="#FFE3A3" stroke-width="22"/>
+   <rect x="-11" y="-50" width="22" height="230" rx="8" fill="#FFE3A3"/>
+   <rect x="11" y="120" width="50" height="20" rx="5" fill="#FFE3A3"/><rect x="11" y="155" width="36" height="20" rx="5" fill="#FFE3A3"/>
+  </g>
+ </svg>
+ <div class="label" id="s1t" style="left:0;right:0;top:60px;text-align:center;font-size:84px;color:#fff;font-weight:800;opacity:0;letter-spacing:1px">Муваффақият калити</div>
+ <div class="label" id="s1s" style="left:0;right:0;top:170px;text-align:center;font-size:36px;color:#FFD98A;font-weight:600;opacity:0">Дейл Карнеги · 1-китоб · Кириш</div>
+</div>
+
+<!-- S2 OFFICE -->
+<div class="scene" id="s2"><svg class="bg" id="s2bg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg></div>
+<!-- S3 CLASS 1912 -->
+<div class="scene" id="s3"><svg class="bg" id="s3bg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg></div>
+<!-- S4 PIE -->
+<div class="scene" id="s4"><svg class="bg" id="s4bg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg></div>
+<!-- S5 ROCKEFELLER -->
+<div class="scene" id="s5"><svg class="bg" id="s5bg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg></div>
+<!-- S6 TEA -->
+<div class="scene" id="s6"><svg class="bg" id="s6bg" width="1920" height="1080" viewBox="0 0 1920 1080"></svg></div>
+<!-- S7 END -->
+<div class="scene" id="s7">
+ <svg class="bg" width="1920" height="1080"><rect width="1920" height="1080" fill="#1F3A5F"/>
+  <g transform="translate(960,330) scale(.55)" opacity=".95">
+   <circle cx="0" cy="-120" r="70" fill="none" stroke="#FFD98A" stroke-width="22"/>
+   <rect x="-11" y="-50" width="22" height="230" rx="8" fill="#FFD98A"/>
+   <rect x="11" y="120" width="50" height="20" rx="5" fill="#FFD98A"/><rect x="11" y="155" width="36" height="20" rx="5" fill="#FFD98A"/>
+  </g></svg>
+ <div class="label" style="left:0;right:0;top:490px;text-align:center;font-size:70px;color:#fff;font-weight:800">Муваффақият калити</div>
+ <div class="label" id="s7n" style="left:0;right:0;top:600px;text-align:center;font-size:44px;color:#FFD98A;font-weight:700">Кейинги роликда: биринчи сабоқ</div>
+ <div class="label" style="left:0;right:0;bottom:70px;text-align:center;font-size:28px;color:#b9c7d8;font-weight:500">Манба: Дейл Карнеги, «Дўст орттириш ва одамларга таъсир кўрсатиш тўғрисида», 8-бет</div>
+</div>
+
+<div id="cap"></div>
+<script src="ovoz/timing.js"></script>
+<script>
+// ---------- drawing helpers ----------
+const SK=['#F2C9A0','#E8B48A','#D9A07A','#F5D3B3'];
+function person(o){ // x,y (feet center), s scale, shirt, skin, hair, female, armsUp, mood, faceDir, id, seated
+ const {x,y,s=1,shirt='#4E7BB5',skin=SK[0],hair='#3B2A1E',female=false,mood='smile',id='',seated=false,pants='#2E3B4E',look=0}=o;
+ const legs = seated ? `<rect x="-38" y="-120" width="34" height="70" rx="12" fill="${pants}"/><rect x="4" y="-120" width="34" height="70" rx="12" fill="${pants}"/>`
+   : `<rect x="-36" y="-150" width="32" height="150" rx="14" fill="${pants}"/><rect x="4" y="-150" width="32" height="150" rx="14" fill="${pants}"/>`;
+ const by = seated? -120 : -150;
+ const body=`<path d="M-62 ${by} Q-66 ${by-170} -30 ${by-190} L30 ${by-190} Q66 ${by-170} 62 ${by}Z" fill="${shirt}"/>`;
+ const hy=by-250;
+ const hairS = female ? `<path d="M-52 ${hy+10} Q-58 ${hy-62} 0 ${hy-66} Q58 ${hy-62} 52 ${hy+10} L56 ${hy+70} Q40 ${hy+40} 40 ${hy} Q0 ${hy-30} -40 ${hy} Q-40 ${hy+40} -56 ${hy+70}Z" fill="${hair}"/>`
+   : `<path d="M-50 ${hy-4} Q-50 ${hy-64} 0 ${hy-64} Q50 ${hy-64} 50 ${hy-4} Q30 ${hy-30} 0 ${hy-28} Q-30 ${hy-30} -50 ${hy-4}Z" fill="${hair}"/>`;
+ let mouth = mood==='smile'?`<path d="M-16 ${hy+20} Q0 ${hy+34} 16 ${hy+20}" stroke="#7a3b2e" stroke-width="5" fill="none" stroke-linecap="round"/>`
+  : mood==='laugh'?`<path d="M-18 ${hy+16} Q0 ${hy+40} 18 ${hy+16}Z" fill="#7a3b2e"/>`
+  : mood==='sad'?`<path d="M-14 ${hy+28} Q0 ${hy+18} 14 ${hy+28}" stroke="#7a3b2e" stroke-width="5" fill="none" stroke-linecap="round"/>`
+  : `<path d="M-12 ${hy+24} L12 ${hy+24}" stroke="#7a3b2e" stroke-width="5" stroke-linecap="round"/>`;
+ const eyes=`<circle cx="${-18+look}" cy="${hy-6}" r="6" fill="#2b2b2b"/><circle cx="${18+look}" cy="${hy-6}" r="6" fill="#2b2b2b"/>`;
+ const head=`<rect x="-14" y="${by-205}" width="28" height="22" fill="${skin}"/><ellipse cx="0" cy="${hy}" rx="50" ry="56" fill="${skin}"/>${hairS}${eyes}${mouth}`;
+ return `<g ${id?`id="${id}"`:''} transform="translate(${x},${y}) scale(${s})">${legs}${body}${head}</g>`;
+}
+function desk(x,y,w=360){return `<g transform="translate(${x},${y})"><rect x="${-w/2}" y="-20" width="${w}" height="22" rx="6" fill="#A8774B"/><rect x="${-w/2+14}" y="2" width="16" height="120" fill="#8B5E34"/><rect x="${w/2-30}" y="2" width="16" height="120" fill="#8B5E34"/></g>`}
+
+// ---------- S2 office ----------
+document.getElementById('s2bg').innerHTML=`
+ <rect width="1920" height="1080" fill="#E9EEF3"/>
+ <rect y="820" width="1920" height="260" fill="#CFD8E2"/>
+ <rect x="120" y="120" width="420" height="300" rx="10" fill="#cfe3f3" stroke="#b5c6d6" stroke-width="10"/>
+ <line x1="330" y1="120" x2="330" y2="420" stroke="#b5c6d6" stroke-width="8"/>
+ <g id="s2lone">
+  ${desk(470,740,420)}
+  <rect x="380" y="620" width="160" height="100" rx="8" fill="#3c4a5c"/><rect x="392" y="630" width="136" height="80" fill="#8fb3d9"/>
+  <g transform="translate(470,700)"><rect x="-10" y="80" width="20" height="20" fill="#3c4a5c"/></g>
+  ${person({x:660,y:800,s:1.0,shirt:'#7D8FA6',mood:'flat',seated:true,look:-6})}
+  <g transform="translate(300,690)"><rect x="-30" y="-30" width="60" height="44" rx="4" fill="#fff" stroke="#ccc" stroke-width="3"/><rect x="-30" y="-46" width="60" height="18" rx="3" fill="#e8e8e8"/></g>
+ </g>
+ <g id="s2group">
+  ${person({x:1300,y:800,s:.95,shirt:'#E8A33D',skin:SK[1],mood:'laugh',female:true,hair:'#5a3a22',look:6})}
+  ${person({x:1520,y:800,s:1.0,shirt:'#4E9F6E',skin:SK[2],mood:'laugh',look:-6})}
+  ${person({x:1730,y:800,s:.92,shirt:'#C2575B',skin:SK[3],mood:'smile',hair:'#222',look:-8})}
+ </g>
+ <g id="s2q" opacity="0"><circle cx="760" cy="330" r="46" fill="#fff" stroke="#1F3A5F" stroke-width="5"/><text x="760" y="352" font-size="62" font-weight="800" text-anchor="middle" fill="#1F3A5F" font-family="Montserrat">?</text></g>`;
+
+// ---------- S3 evening class 1912 (sepia) ----------
+let aud='';
+const seats=[[480,700],[700,700],[920,700],[1140,700],[590,790],[810,790],[1030,790]];
+seats.forEach((p,i)=>{aud+=`<g transform="translate(${p[0]},${p[1]})"><rect x="-70" y="-40" width="140" height="18" fill="#7a5a3a"/>${person({x:0,y:60,s:.82,shirt:['#6b5a48','#5a4a3c','#7a6650','#4f4336'][i%4],skin:'#e0c0a0',hair:['#3b2a1e','#555','#2b2b2b','#7a5a3a'][i%4],female:i%3==1,mood:'smile',seated:true,look:8})}</g>`});
+document.getElementById('s3bg').innerHTML=`
+ <defs><filter id="sep"><feColorMatrix type="matrix" values=".39 .77 .19 0 0  .35 .69 .17 0 0  .27 .53 .13 0 0  0 0 0 1 0"/></filter>
+ <radialGradient id="lamp" cx="50%" cy="0%" r="80%"><stop offset="0" stop-color="#fff6d8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient></defs>
+ <g filter="url(#sep)">
+  <rect width="1920" height="1080" fill="#cbb79a"/>
+  <rect y="700" width="1920" height="380" fill="#a88a66"/>
+  <rect x="1250" y="200" width="560" height="330" rx="8" fill="#2f3b33" stroke="#6b4e30" stroke-width="16"/>
+  <g stroke="#e8e2d0" stroke-width="5" fill="none" stroke-linecap="round"><path d="M1310 280 q40 -30 80 0 t80 0"/><path d="M1310 350 h300"/><path d="M1310 420 h220"/></g>
+  <text x="140" y="160" font-family="Georgia,serif" font-size="70" font-weight="700" fill="#5a4630">1912</text>
+  <text x="140" y="215" font-family="Georgia,serif" font-size="36" fill="#5a4630">Нью-Йорк</text>
+  <rect x="160" y="300" width="300" height="380" fill="#8fa3b0" stroke="#6b4e30" stroke-width="14"/>
+  <circle cx="360" cy="380" r="26" fill="#f5ecd0"/>
+  ${person({x:1530,y:800,s:1.0,shirt:'#3e4a5a',skin:'#e6c6a6',hair:'#4a3626',mood:'smile',look:-10})}
+  ${aud}
+  <rect width="1920" height="1080" fill="url(#lamp)"/>
+ </g>
+ <rect width="1920" height="1080" fill="none" stroke="#3a2a1a" stroke-width="40" opacity=".35"/>`;
+
+// ---------- S4 pie chart ----------
+function arc(cx,cy,r,a0,a1){const p=(a)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];const [x0,y0]=p(a0),[x1,y1]=p(a1);const l=(a1-a0)>Math.PI?1:0;return `M${cx} ${cy} L${x0} ${y0} A${r} ${r} 0 ${l} 1 ${x1} ${y1}Z`;}
+const A0=-Math.PI/2, A15=A0+2*Math.PI*0.15;
+document.getElementById('s4bg').innerHTML=`
+ <rect width="1920" height="1080" fill="#F6EFE3"/>
+ <defs><radialGradient id="pg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE7B0" stop-opacity=".9"/><stop offset="1" stop-color="#FFE7B0" stop-opacity="0"/></radialGradient></defs>
+ <circle id="s4glow" cx="960" cy="400" r="420" fill="url(#pg)" opacity="0"/>
+ <g id="s4pie">
+  <path id="s4big" d="${arc(960,400,270,A15,A0+2*Math.PI-0.0001)}" fill="#4E9F6E"/>
+  <path id="s4small" d="${arc(960,400,270,A0,A15)}" fill="#1F3A5F" transform="translate(28,-24)"/>
+ </g>
+ <g id="s4l1" opacity="0"><line x1="1180" y1="215" x2="1310" y2="160" stroke="#1F3A5F" stroke-width="4"/>
+  <text x="1320" y="145" font-family="Montserrat" font-weight="800" font-size="54" fill="#1F3A5F">15%</text>
+  <text x="1320" y="195" font-family="Montserrat" font-weight="600" font-size="34" fill="#1F3A5F">техник билим</text></g>
+ <g id="s4l2" opacity="0"><line x1="720" y1="500" x2="560" y2="560" stroke="#2f7a50" stroke-width="4"/>
+  <text x="540" y="560" text-anchor="end" font-family="Montserrat" font-weight="700" font-size="38" fill="#2f7a50">одамлар билан</text>
+  <text x="540" y="610" text-anchor="end" font-family="Montserrat" font-weight="700" font-size="38" fill="#2f7a50">муомала, раҳбарлик</text></g>
+ <g id="s4hands" opacity="0" transform="translate(905,440) scale(.9)">
+  <path d="M-150 30 L-40 30 Q-10 30 10 10 L50 -20 Q66 -32 76 -18 Q84 -6 70 6 L40 34 L120 34" fill="none" stroke="#F2C9A0" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M250 -10 L150 -10 Q120 -10 96 10 L60 40 Q46 54 58 64 Q70 72 84 60 L110 40 L20 40" fill="none" stroke="#D9A07A" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="-230" y="2" width="90" height="56" rx="10" fill="#1F3A5F"/><rect x="240" y="-38" width="90" height="56" rx="10" fill="#E8A33D"/>
+ </g>`;
+
+// ---------- S5 Rockefeller ----------
+document.getElementById('s5bg').innerHTML=`
+ <rect width="1920" height="1080" fill="#3A2C22"/>
+ <rect x="0" y="0" width="1920" height="1080" fill="url(#wood)"/>
+ <defs><linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a372a"/><stop offset=".5" stop-color="#5a4433"/><stop offset="1" stop-color="#4a372a"/></linearGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3E6CC"/><stop offset="1" stop-color="#E5D2AE"/></linearGradient></defs>
+ <g transform="translate(560,400) scale(.92)">
+  <rect x="-250" y="-330" width="500" height="620" rx="12" fill="#B8893F"/>
+  <rect x="-222" y="-302" width="444" height="564" fill="url(#paper)"/>
+  <g stroke="#5a4433" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M-160 262 Q-150 120 -60 90 L60 90 Q150 120 160 262"/>
+   <path d="M-40 92 L0 160 L40 92"/>
+   <path d="M-25 70 L-25 95 M25 70 L25 95"/>
+   <ellipse cx="0" cy="-30" rx="88" ry="110"/>
+   <path d="M-82 -70 Q-60 -150 0 -150 Q60 -150 82 -70"/>
+   <path d="M-52 -52 q16 -8 32 0 M20 -52 q16 -8 32 0"/><ellipse cx="-36" cy="-34" rx="9" ry="6"/><ellipse cx="36" cy="-34" rx="9" ry="6"/>
+   <path d="M-6 -20 L-12 20 Q0 28 10 20"/>
+   <path d="M-28 48 Q0 52 28 48"/>
+   <path d="M-88 -20 q-14 10 -2 34 M88 -20 q14 10 2 34"/>
+  </g>
+  <text x="0" y="230" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#5a4433">Жон Д. Рокфеллер</text>
+ </g>`;
+
+// ---------- S6 tea ----------
+document.getElementById('s6bg').innerHTML=`
+ <defs><linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF4E0"/><stop offset="1" stop-color="#F8DDB0"/></linearGradient>
+ <radialGradient id="sun" cx="20%" cy="15%" r="60%"><stop offset="0" stop-color="#FFE3A3" stop-opacity=".9"/><stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1920" height="1080" fill="url(#warm)"/>
+ <rect y="760" width="1920" height="320" fill="#E9C893"/>
+ <rect x="120" y="120" width="420" height="300" rx="10" fill="#fff5d8" stroke="#e0c08a" stroke-width="10"/>
+ <line x1="330" y1="120" x2="330" y2="420" stroke="#e0c08a" stroke-width="8"/>
+ <rect width="1920" height="1080" fill="url(#sun)"/>
+ ${desk(960,720,700)}
+ <g id="s6cup1" transform="translate(860,680)"><path d="M-30 -40 L30 -40 L24 10 Q0 18 -24 10Z" fill="#fff" stroke="#d9b98a" stroke-width="3"/><path d="M30 -28 q22 4 12 26 q-6 6 -16 2" fill="none" stroke="#d9b98a" stroke-width="5"/></g>
+ <g id="s6steam" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"><path d="M850 620 q-14 -20 0 -40 q14 -20 0 -40"/><path d="M872 620 q-14 -20 0 -40 q14 -20 0 -40"/></g>
+ ${person({x:700,y:850,s:1.0,shirt:'#7D8FA6',mood:'smile',look:8,id:'s6a'})}
+ ${person({x:1220,y:850,s:1.0,shirt:'#4E9F6E',skin:SK[2],mood:'laugh',look:-8,id:'s6b'})}
+ <g id="s6arm"><path d="M750 560 Q810 600 850 650" stroke="#7D8FA6" stroke-width="32" fill="none" stroke-linecap="round"/><circle cx="852" cy="654" r="19" fill="${SK[0]}"/></g>
+ <g id="s6hearts" opacity="0" fill="#E8A33D"><path d="M960 400 c-20 -30 -60 -6 -40 22 l40 36 l40 -36 c20 -28 -20 -52 -40 -22z"/></g>`;
+
+// ---------- timeline ----------
+const S=[['s1',0,3.6],['s2',3.0,10.6],['s3',10.0,18.6],['s4',18.0,34.6],['s5',34.0,42.6],['s6',42.0,50.6],['s7',50.0,55]];
+const CAP=[
+ [4.0,10.2,'Билим бор. Тажриба бор.<br>Лекин нимадир етишмайди...'],
+ [10.8,14.3,'1912 йилдан бошлаб Дейл Карнеги<br>катталар учун курслар олиб борди.'],
+ [14.6,18.2,'Одамларга энг кўп кераги —<br>бошқалар билан тил топиша олиш.'],
+ [19.0,26.8,'Тадқиқотлар кўрсатдики: муваффақиятнинг атиги<br>15 фоизи техник билимга боғлиқ экан...'],
+ [27.2,34.2,'...катта қисми эса одамлар билан муомала<br>қила олишга, раҳбарликка боғлиқ.'],
+ [35.0,42.2,'«Одамлар билан муомала қилиш қобилияти учун мен<br>бошқа ҳамма нарсадан кўпроқ ҳақ тўлайман».<small>— Жон Рокфеллер</small>'],
+ [43.0,50.2,'Бу маҳоратни ҳар ким ўрганиши мумкин.<br>Бу китоб — шу йўлдаги амалий қўлланма.'],
+];
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=v=>v<.5?2*v*v:1-Math.pow(-2*v+2,2)/2;
+function fade(t,a,b,f=.6){return cl(Math.min((t-a)/f,(b-t)/f));}
+const $=id=>document.getElementById(id);
+function renderD(t){
+ for(const [id,a,b] of S){const o=(t>b)?0:(a===0?1:cl((t-a)/.6));const el=$(id);el.style.opacity=o;el.style.display=o>0?'block':'none';
+  const p=cl((t-a)/(b-a));const sv=el.querySelector('svg.bg'); if(sv&&id!=='s1'&&id!=='s7') sv.style.transform=`scale(${1+0.05*p})`;}
+ // S1
+ $('s1glow').setAttribute('opacity',cl((t-0.4)/1.2));
+ $('s1key').setAttribute('opacity',cl((t-0.6)/1.0));
+ $('s1key').setAttribute('transform',`translate(960,${560-40*ease(cl((t-0.6)/1.6))})`);
+ $('s1t').style.opacity=cl((t-1.0)/0.8); $('s1s').style.opacity=cl((t-1.5)/0.8);
+ // S2
+ $('s2q').setAttribute('opacity',cl((t-6.5)/0.8));
+ // S4
+ const g=cl((t-27.2)/1.2);
+ $('s4l1').setAttribute('opacity',cl((t-19.5)/0.8));
+ $('s4l2').setAttribute('opacity',cl((t-27.6)/0.8));
+ $('s4glow').setAttribute('opacity',g);
+ $('s4hands').setAttribute('opacity',cl((t-28.4)/1.0));
+ $('s4big').setAttribute('transform',`translate(960,400) scale(${1+0.05*g}) translate(-960,-400)`);
+ const grow=ease(cl((t-18.4)/1.6));
+ $('s4pie').setAttribute('transform',`translate(960,400) scale(${0.3+0.7*grow}) rotate(${-90+90*grow}) translate(-960,-400)`);
+ // S6
+ const k=ease(cl((t-43.5)/2.0));
+ $('s6arm').setAttribute('transform',`translate(${180*k},${-10*k})`);
+ $('s6cup1').setAttribute('transform',`translate(${860+180*k},680)`);
+ $('s6steam').setAttribute('transform',`translate(${180*k},${-6*Math.sin(t*2)})`);
+ $('s6hearts').setAttribute('opacity',cl((t-46)/1));
+ $('s6hearts').setAttribute('transform',`translate(0,${-20*cl((t-46)/3)})`);
+ // S7
+ $('s7n').style.opacity=cl((t-51)/0.8);
+ // caption
+ const c=CAP.find(x=>t>=x[0]-0.5&&t<=x[1]+0.5); const cap=$('cap');
+ if(c){ if(cap.dataset.k!=c[0]){cap.innerHTML=c[2];cap.dataset.k=c[0];} cap.style.opacity=fade(t,c[0],c[1],.5); cap.style.transform=`translateY(${(1-cl((t-c[0])/.5))*20}px)`;}
+ else cap.style.opacity=0;
+}
+function warp(t){const D=WARP.D,A=WARP.A;for(let i=0;i<A.length-1;i++){if(t<A[i+1]||i==A.length-2){const f=Math.min(1,Math.max(0,(t-A[i])/(A[i+1]-A[i])));return D[i]+f*(D[i+1]-D[i]);}}return D[D.length-1];}
+window.render=t=>renderD(warp(t)); window.TOTAL=WARP.A[WARP.A.length-1]; renderD(0);
+</script>
+</body></html>

@@ -1,0 +1,16 @@
+{
+  "segments": [
+    {"design":[0,3],   "clip":"l01.wav", "min":3.6},
+    {"design":[3,9],   "clip":"l02.wav"},
+    {"design":[9,15],  "clip":"l03.wav"},
+    {"design":[15,21], "clip":"l04.wav"},
+    {"design":[21,26], "clip":"l05.wav"},
+    {"design":[26,35], "clip":"l06.wav"},
+    {"design":[35,41], "clip":"l07.wav"},
+    {"design":[41,48], "clip":"l08.wav"},
+    {"design":[48,54], "clip":"l09.wav"},
+    {"design":[54,58], "clip":"l10.wav"},
+    {"design":[58,62], "clip":"l11.wav", "min":7.0}
+  ],
+  "music": {"sections":[{"seg":0,"style":"reflect"},{"seg":2,"style":"tense"},{"seg":7,"style":"warm"},{"seg":10,"style":"uplift"}], "bell_seg":9}
+}
